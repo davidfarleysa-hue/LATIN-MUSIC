@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Festival Latin Music 2026</title>
+  <link rel="stylesheet" href= "CSS/style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      <h2>Festival<br><span>LATIN MUSIC</span></h2>
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav id="menu">
+      <a href="index.html">INICIO</a>
+      <a href="programacion.html">PROGRAMACIÓN</a>
+      <a href="boletas.html">BOLETAS</a>
+      <a href="Preguntas.html">PREGUNTAS FRECUENTES</a>
+      <a href="boletas.html">CONTACTO</a>
+    </nav>
+  </header>
+
+
+  <section class="hero">
+    <img src="img/paginafestivalordenador.jpg" alt="Festival LATIN MUSIC" class="ordenador">
+    <img src="img/paginafestivalcelular.png" alt="Festival LATIN MUSIC" class="celular">
+    <a href="boletas.html" class="boton-comprar">Comprar</a>
+    </div>
+  </section>
+
+  <section class="descripcion">
+    <h2>Un encuentro de música, arte y sabor</h2>
+    <p class="letra">
+      Sumérgete en una experiencia única donde la energía de los conciertos en vivo se mezcla con el color y la
+      creatividad del arte urbano. Recorre espacios llenos de murales, performances y exhibiciones que celebran la
+      diversidad cultural de nuestra región. <br>
+
+      Déjate llevar por los ritmos que nos unen —desde la cumbia y el reggae hasta el rock y el hip-hop— mientras
+      disfrutas de una oferta gastronómica que deleita los sentidos con lo mejor de la cocina latinoamericana. <br>
+
+      Tres días para vibrar, compartir y descubrir nuevas formas de vivir la cultura.
+      ¡Ven y sé parte de esta gran fiesta que celebra nuestras raíces, sabores y sonidos! <br>
+    </p>
+  </section>
+
+  <footer>
+    <div class="redes">
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+      <a href="#">Facebook</a>
+    </div>
+
+    <div class="enlaces">
+      <a href="#">Política de privacidad</a> |
+      <a href="#">Términos y Condiciones</a> |
+      <a href="#">Contáctanos</a>
+    </div>
+
+    <p>© 2026 Latin Music Festival</p>
+  </footer>
+
+</body>
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('menu');
+
+  menuToggle.addEventListener('click', () => {
+    menu.classList.toggle('active');
+  });
+</script>
+
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href= "CSS/style.css">
+    <title>Preguntas</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+          <h2>Festival<br><span>LATIN MUSIC</span></h2>
+        </div>
+    
+        <div class="menu-toggle" id="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+    
+        <nav id="menu">
+          <a href="index.html">INICIO</a>
+          <a href="programacion.html">PROGRAMACIÓN</a>
+          <a href="boletas.html">BOLETAS</a>
+          <a href="Preguntas.html">PREGUNTAS FRECUENTES</a>
+          <a href="boletas.html">CONTACTO</a>
+        </nav>
+      </header>
+    <section class="preguntas">
+        <h1>Preguntas frecuentes</h1>
+        <a href="#" class="preguntas frecuente">¿CÚAL ES LA UBICACIÓN DEL FESTIVAL?</a> <br>
+        <a href="#" class="preguntas frecuente">¿HAY RESTRICCIÓN DE EDAD EN EL LATIN FESTIVAL?</a> <br>
+        <a href="#" class="preguntas frecuente">¿QUE BOLETA SE ADAPTA MEJOR A LO QUE QUIERO?</a> <br>
+        <a href="#" class="preguntas frecuente">¿CUÁLES SON LOS HORARIOS Y FECHAS DEL FESTIVAL?</a> <br> 
+        <a href="#" class="preguntas frecuente">¿HABRÁ ZONAS DE DESCANSO?</a> <br>
+        <a href="#" class="preguntas frecuente">¿EL FESTIVAL CUENTA CON ACCESO Y SERVICIOS PARA PERSONAS CON DISCAPACIDAD?</a>
+    </section>
+    <footer>
+        <div class="redes">
+            <a href="#"><i class="fa fa-instagram" aria-hidden="true"></i>Instagram</a>
+
+            <a href="#">YouTube</a>
+            <a href="#">Facebook</a>
+        </div>
+
+        <div class="enlaces">
+            <a href="#">Política de privacidad </a> |
+            <a href="#">Términos y Condiciones</a> |
+            <a href="#">Contáctanos</a>
+        </div>
+
+        <p>© 2026 Latin Music Festival</p>
+    </footer>
+</body>
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('menu');
+  
+    menuToggle.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</html>
