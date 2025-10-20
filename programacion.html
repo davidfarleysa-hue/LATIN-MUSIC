@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href= "CSS/style.css">
+    <title>Programación</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+          <h2>Festival<br><span>LATIN MUSIC</span></h2>
+        </div>
+    
+        <div class="menu-toggle" id="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+    
+        <nav id="menu">
+          <a href="index.html">INICIO</a>
+          <a href="programacion.html">PROGRAMACIÓN</a>
+          <a href="boletas.html">BOLETAS</a>
+          <a href="Preguntas.html">PREGUNTAS FRECUENTES</a>
+          <a href="boletas.html">CONTACTO</a>
+        </nav>
+      </header>
+
+    <section class="programacion">
+        <h2>Programación 2026</h2>
+        <div class="cards-container">
+            <div class="azul">
+                <h3>Sabado 18 de julio</h3>
+                <p>
+                    Chayanne <br>
+                    Shakira <br>
+                    Marc Anthony <br>
+                </p>
+                <h3>Gastronomía</h3>
+                <p>Puerto rico <br>
+                    Perú <br>
+                    Argentina
+                </p>
+            </div>
+
+            <div>
+                <h3>Domingo 19 de julio</h3>
+                <p>
+                    Luis Miguel <br>
+                    Bad Bunny <br>
+                    Rauw Alejandro <br>
+                </p>
+                <h3>Gastronomía</h3>
+                <p>México <br>
+                    Brasil <br>
+                    Cuba
+                </p>
+            </div>
+
+            <div class="azul">
+                <h3>Lunes 20 de julio</h3>
+                <p>
+                    Daddy Yankee <br>
+                    Feid <br>
+                    Karol G <br>
+                </p>
+                <h3>Gastronomía</h3>
+                <p>Colombia <br>
+                    Centroamérica <br>
+                    Venezuela
+                </p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="redes">
+            <a href="#">Instagram</a>
+            <a href="#">YouTube</a>
+            <a href="#">Facebook</a>
+        </div>
+
+        <div class="enlaces">
+            <a href="#">Política de privacidad</a> |
+            <a href="#">Términos y Condiciones</a> |
+            <a href="#">Contáctanos</a>
+        </div>
+
+        <p>© 2026 Latin Music Festival</p>
+    </footer>
+
+</body>
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('menu');
+
+  menuToggle.addEventListener('click', () => {
+    menu.classList.toggle('active');
+  });
+</script>
+
+</html>

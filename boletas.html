@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href= "CSS/style.css">
+    <title>Compra Boletas</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+          <h2>Festival<br><span>LATIN MUSIC</span></h2>
+        </div>
+    
+        <div class="menu-toggle" id="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+    
+        <nav id="menu">
+          <a href="index.html">INICIO</a>
+          <a href="programacion.html">PROGRAMACIÓN</a>
+          <a href="boletas.html">BOLETAS</a>
+          <a href="Preguntas.html">PREGUNTAS FRECUENTES</a>
+          <a href="boletas.html">CONTACTO</a>
+        </nav>
+      </header>
+    <span class="spant">
+        LA ESPERA TERMINÓ
+    </span>
+    <H1 class="texto">Entradas disponibles</H1>
+    <div class="cards-container">
+        <div>
+            <h3>General</h3>
+            <p class="valor">230.000 COP</p> <button>Comprar</button>
+        </div>
+        <div>
+            <h3>VIP</h3>
+            <p class="valor">530.000 COP</p> <button>Comprar</button>
+        </div>
+        <div>
+            <h3>Full Pass</h3>
+            <p class="valor">820.000 COP</p> <button>Comprar</button>
+        </div>
+    </div>
+    <div>
+        <h1 class="texto"> ¿Alguna duda?</h1>
+        <form>
+
+            <input type="text" name="" id="" placeholder="NOMBRE">
+
+
+            <input type="text" name="" id="" placeholder="CORREO">
+
+
+            <input type="text" name="" id="" placeholder="TU DUDA">
+
+        </form>
+    </div>
+    <footer>
+        <div class="redes">
+            <a href="#">Instagram</a>
+            <a href="#">YouTube</a>
+            <a href="#">Facebook</a>
+        </div>
+
+        <div class="enlaces">
+            <a href="#">Política de privacidad</a> |
+            <a href="#">Términos y Condiciones</a> |
+            <a href="#">Contáctanos</a>
+        </div>
+
+        <p>© 2026 Latin Music Festival</p>
+    </footer>
+</body>
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('menu');
+  
+    menuToggle.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</html>
